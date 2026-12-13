@@ -1,0 +1,102 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU/PCIe/SSE2",
+  "driver": "4.6.0 NVIDIA 621.14",
+  "samples": [
+    {
+      "size": "1280x720",
+      "quality": "low",
+      "frames": 231,
+      "seconds": 2.0038,
+      "fps": 115.3,
+      "working_set_mib": 179.9
+    },
+    {
+      "size": "1280x720",
+      "quality": "medium",
+      "frames": 227,
+      "seconds": 2.0065,
+      "fps": 113.1,
+      "working_set_mib": 180.7
+    },
+    {
+      "size": "1280x720",
+      "quality": "high",
+      "frames": 200,
+      "seconds": 2.0047,
+      "fps": 99.8,
+      "working_set_mib": 182.6
+    },
+    {
+      "size": "1600x900",
+      "quality": "low",
+      "frames": 231,
+      "seconds": 2.0056,
+      "fps": 115.2,
+      "working_set_mib": 182.1
+    },
+    {
+      "size": "1600x900",
+      "quality": "medium",
+      "frames": 229,
+      "seconds": 2.0012,
+      "fps": 114.4,
+      "working_set_mib": 185.6
+    },
+    {
+      "size": "1600x900",
+      "quality": "high",
+      "frames": 230,
+      "seconds": 2.0011,
+      "fps": 114.9,
+      "working_set_mib": 185.6
+    },
+    {
+      "size": "1920x1080",
+      "quality": "low",
+      "frames": 234,
+      "seconds": 2.0034,
+      "fps": 116.8,
+      "working_set_mib": 185.6
+    },
+    {
+      "size": "1920x1080",
+      "quality": "medium",
+      "frames": 231,
+      "seconds": 2.0054,
+      "fps": 115.2,
+      "working_set_mib": 185.6
+    },
+    {
+      "size": "1920x1080",
+      "quality": "high",
+      "frames": 231,
+      "seconds": 2.0045,
+      "fps": 115.2,
+      "working_set_mib": 185.6
+    },
+    {
+      "size": "2560x1440",
+      "quality": "low",
+      "frames": 233,
+      "seconds": 2.0006,
+      "fps": 116.5,
+      "working_set_mib": 185.5
+    },
+    {
+      "size": "2560x1440",
+      "quality": "medium",
+      "frames": 232,
+      "seconds": 2.004,
+      "fps": 115.8,
+      "working_set_mib": 182.2
+    },
+    {
+      "size": "2560x1440",
+      "quality": "high",
+      "frames": 232,
+      "seconds": 2.0002,
+      "fps": 116.0,
+      "working_set_mib": 185.5
+    }
+  ]
+}
