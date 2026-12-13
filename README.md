@@ -1,5 +1,14 @@
 # 最后一发 · Last Chamber 3D
 
+## 下载 Windows 版
+
+**[下载 Windows x64 免安装版（v1.0.0）](https://github.com/Haalandrain/LastChamber/releases/download/v1.0.0/LastChamber3D-Windows-x64.zip)**
+
+1. 下载并完整解压 ZIP。
+2. 打开解压后的 `LastChamber3D` 文件夹，双击 `LastChamber3D.exe`。请保留同目录下的 `_internal` 文件夹。
+
+适用于 Windows 10/11 x64，无需安装 Python。
+
 一款用 Python 和 Panda3D 开发的第一人称单人策略游戏。机械庄家坐在实验桌对面。玩家通过桌上的生命监测器、机械计数仪、道具槽和记录终端判断下一步行动。
 
 ![运行中的 3D 对局](docs/3D/arena.png)
